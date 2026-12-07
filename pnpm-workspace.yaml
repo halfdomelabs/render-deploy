@@ -4,6 +4,9 @@ linkWorkspacePackages: true
 
 minimumReleaseAge: 2880 # 2 days
 
+minimumReleaseAgeExclude:
+  - '@ktam/*'
+
 trustPolicy: no-downgrade
 
 trustPolicyIgnoreAfter: 43800 # 1 month
